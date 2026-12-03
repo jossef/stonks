@@ -26,6 +26,12 @@ https://docs.google.com/spreadsheets/d/1bo6MEyI9WHOUDB5q21C4e9LLOmTX-fih-JIJPEGJ
    - תשנו או תוסיפו קבצים בהתאם למה שמעניין אתכם. הסבר על המבנה בהמשך
 
 ### אופציונלי - להריץ מקומית ולבדוק שזה עובד
+   - תיצרו סביבה וירטואלית ותתקינו את התלויות:
+     ```sh
+     python3 -m venv .venv
+     source .venv/bin/activate
+     pip install -r requirements.txt
+     ```
    - תריצו את הסקריפט:
      ```sh
      python main.py
